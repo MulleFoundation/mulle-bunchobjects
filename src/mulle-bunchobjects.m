@@ -289,7 +289,7 @@ id   mulle_bunchinfo_alloc_instance( struct mulle_bunchinfo *info, Class self, s
    // and place isa pointer there
    //
    obj = bunch_alloc_instance( bunch);
-   object_setClass( obj, self);
+   _mulle_objc_object_set_isa( obj, (struct _mulle_objc_class *) self);
 
    //
    // bunch full ? have one ready for next time
