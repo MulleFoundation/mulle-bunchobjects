@@ -29,7 +29,6 @@ objects of the bunch have been released.
 
 |   Requirement         | Release Version  | Description
 |-----------------------|------------------|---------------
-| [MulleObjC](https://github.com/mulle-objc/MulleObjC) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/MulleObjC.svg) [![Build Status](https://github.com/mulle-objc/MulleObjC/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/MulleObjC/actions/workflows/mulle-sde-ci.yml) | 💎 A collection of Objective-C root classes for mulle-objc
 | [objc-compat](https://github.com/MulleFoundation/objc-compat) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/objc-compat.svg) [![Build Status](https://github.com/MulleFoundation/objc-compat/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/objc-compat/actions/workflows/mulle-sde-ci.yml) | 🔗 Glue for Objective-C code to support different Foundations
 
 ### You are here
@@ -38,7 +37,7 @@ objects of the bunch have been released.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-bunchobjects to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-bunchobjects to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/mulle-bunchobjects
@@ -46,7 +45,7 @@ mulle-sde add github:MulleFoundation/mulle-bunchobjects
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-bunchobjects and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-bunchobjects and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -59,7 +58,6 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [MulleObjC](https://github.com/mulle-objc/MulleObjC)             | 💎 A collection of Objective-C root classes for mulle-objc
 | [objc-compat](https://github.com/MulleFoundation/objc-compat)             | 🔗 Glue for Objective-C code to support different Foundations
 
 Download the latest [tar](https://github.com/MulleFoundation/mulle-bunchobjects/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleFoundation/mulle-bunchobjects/archive/refs/tags/latest.zip) archive and unpack it.
