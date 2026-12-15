@@ -10,7 +10,6 @@
       repo="mulle-bunchobjects";
       homepage="https://github.com/MulleFoundation/mulle-bunchobjects";
       license="BSD-3-Clause";
-      version="0.20.12";
    };
    dependencies =
    (
