@@ -3,6 +3,15 @@
 
 
 
+  libMulleObjC-startup.a(MulleObjC-startup.m.o): undefined reference to
+  symbol `'mulle_objc_universe_configure'`
+  libMulleObjC.so.0: error adding symbols: DSO missing from command line
+
+
+
+
+
+
 * mulle-bunchobjects now only requires objc-compat
 
 
